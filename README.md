@@ -47,6 +47,5 @@ Edite `TAREFAS`, `QUANTUM` ou `CUSTO_TROCA` no início de [escalonamento.py](esc
 
 ## Apresentação
 
-- [Roteiro em PDF](docs/roteiro-apresentacao.pdf) com cálculos por tarefa, demonstração e perguntas para ensaiar.
 - [Slides em PowerPoint](docs/slides-escalonamento.pptx) com os gráficos de execução das três políticas.
 
