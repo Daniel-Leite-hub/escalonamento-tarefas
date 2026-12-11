@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Temporários do Office e do sistema
+~$*
+Thumbs.db
+.DS_Store
+
